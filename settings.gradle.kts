@@ -1,10 +1,10 @@
 import org.jetbrains.intellij.platform.gradle.extensions.intellijPlatform
 
-rootProject.name = "IntelliJ Platform Plugin Template"
+rootProject.name = "DepHelp"
 
 pluginManagement {
     plugins {
-        id("org.jetbrains.kotlin.jvm") version "2.1.20"
+        id("org.jetbrains.kotlin.jvm") version "2.3.21"
         id("org.jetbrains.changelog") version "2.5.0"
     }
 }
@@ -18,6 +18,7 @@ plugins {
 dependencyResolutionManagement {
     // Configure all projects' repositories
     repositories {
+        google()
         mavenCentral()
 
         // IntelliJ Platform Gradle Plugin Repositories Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-repositories-extension.html
