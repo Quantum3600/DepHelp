@@ -13,7 +13,7 @@ dependencies {
     // Jetpack Compose Multiplatform for desktop - provides org.jetbrains.compose packages
     implementation("org.jetbrains.compose.runtime:runtime:1.6.2")
     implementation("org.jetbrains.compose.foundation:foundation:1.6.2")
-    implementation("org.jetbrains.compose.ui:ui:1.6.2")
+    implementation("org.jetbrains.compose.ui:ui:1.11.0")
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
     intellijPlatform {
