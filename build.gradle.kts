@@ -11,7 +11,7 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
 
     // Jetpack Compose Multiplatform for desktop - provides org.jetbrains.compose packages
-    implementation("org.jetbrains.compose.runtime:runtime:1.6.2")
+    implementation("org.jetbrains.compose.runtime:runtime:1.11.1")
     implementation("org.jetbrains.compose.foundation:foundation:1.6.2")
     implementation("org.jetbrains.compose.ui:ui:1.6.2")
 
